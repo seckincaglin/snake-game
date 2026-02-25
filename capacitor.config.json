@@ -1,0 +1,8 @@
+{
+  "appId": "com.snake.game",
+  "appName": "Snake Game",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
